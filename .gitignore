@@ -1,0 +1,39 @@
+# Zig build artifacts
+zig-out/
+zig-cache/
+.zig-cache/
+
+# Build directory
+build/
+
+# Build outputs (except at root for compatibility)
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+
+# Zig compiler
+*.o
+*.obj
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.bak
+*~
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
