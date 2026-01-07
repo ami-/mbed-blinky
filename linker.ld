@@ -4,8 +4,9 @@ MEMORY
     /* Flash memory: 512KB starting at 0x00000000 */
     FLASH (rx) : ORIGIN = 0x00000000, LENGTH = 512K
     
-    /* SRAM: 64KB starting at 0x10000000 */  
-    RAM (rwx) : ORIGIN = 0x10000000, LENGTH = 64K
+    /* Main SRAM: 32KB starting at 0x10000000 */
+    /* (AHB SRAM0/1 at 0x2007C000 and 0x20080000 not used here) */
+    RAM (rwx) : ORIGIN = 0x10000000, LENGTH = 32K
 }
 
 /* Entry point */
